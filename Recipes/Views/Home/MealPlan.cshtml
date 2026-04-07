@@ -1,0 +1,213 @@
+﻿@model Recipes.Models.MealPlannerViewModel
+
+@{
+    ViewBag.Title = "Saved Recipes";
+}
+
+<style>
+    table {
+        border-collapse: separate;
+        border-spacing: 10px;
+        width: 100%;
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    th {
+        background-color: #5C469C;
+        color: white;
+        border-radius: 12px;
+        padding: 12px;
+    }
+
+    .day {
+        background-color: #5C469C;
+        color: white;
+        font-weight: bold;
+        border-radius: 12px;
+    }
+
+    .recipe {
+        background-color: white;
+        color: black;
+        padding: 10px;
+        border-radius: 12px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        font-weight: 500;
+    }
+
+    .add-recipe {
+        background-color: #c79ff1;
+        color: black;
+        padding: 10px 16px;
+        border-radius: 12px;
+        cursor: pointer;
+        border: none;
+        font-weight: 500;
+        margin-top: 8px;
+        transition: background-color 0.3s ease;
+    }
+
+        .add-recipe:hover {
+            background-color: #b678ea;
+        }
+
+    .modal-content {
+        border-radius: 12px;
+    }
+
+    .container {
+        max-width: 900px;
+    }
+
+    .generate-btn {
+        background-color: #c79ff1;
+        color: black;
+        font-weight: bold;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 12px;
+        margin-top: 30px;
+        transition: background-color 0.3s ease;
+    }
+
+        .generate-btn:hover {
+            background-color: #b678ea;
+        }
+</style>
+
+<main aria-labelledby="title" class="container mx-auto px-6 py-10">
+    <h2 id="title" class="text-[45px] leading-[52px] font-bellefair text-center text-white mb-8">
+        Weekly Meal Plan
+    </h2>
+
+    <div class="bg-[#5C469C] rounded-xl p-6 md:p-10 text-center my-4 mx-auto w-100">
+        <div class="bg-white rounded-xl shadow-md p-4 text-[#0C134F]">
+            <table>
+                <tr>
+                    <th></th>
+                    <th>Breakfast</th>
+                    <th>Lunch</th>
+                    <th>Dinner</th>
+                    <th>Snack</th>
+                </tr>
+
+                @{
+                    string[] days = { "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" };
+                    string[] meals = { "Breakfast", "Lunch", "Dinner", "Snack" };
+                }
+
+                @foreach (var day in days)
+                {
+                    <tr>
+                        <td class="day">@day</td>
+                        @foreach (var meal in meals)
+                        {
+                            var savedPlan = Model.WeeklyPlans
+                                .FirstOrDefault(p => p.DayofWeek == day && p.MealType == meal);
+
+                            string recipeName = savedPlan != null
+                                ? Model.Recipes.FirstOrDefault(r => r.RecipeID == savedPlan.RecipeID)?.RecipeName
+                                : null;
+
+                            <td>
+                                @if (!string.IsNullOrEmpty(recipeName))
+                                {
+                                    <div class="recipe">@recipeName</div>
+                                }
+                                else
+                                {
+                                    <button class="add-recipe" data-day="@day" data-meal="@meal" data-bs-toggle="modal" data-bs-target="#recipeModal">
+                                        Add Recipe
+                                    </button>
+                                }
+                            </td>
+
+                        }
+                    </tr>
+                }
+            </table>
+        </div>
+
+        <button class="generate-btn">Generate Grocery List</button>
+    </div>
+
+    <!-- Recipe Modal -->
+    <div class="modal fade" id="recipeModal" tabindex="-1" aria-labelledby="recipeModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content text-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="recipeModalLabel">Select a Recipe</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="selectedDay" />
+                    <input type="hidden" id="selectedMeal" />
+                    <select id="recipeSelect" class="form-control">
+                        <option value="">-- Select Recipe --</option>
+                        @foreach (var recipe in Model.Recipes)
+                        {
+                            <option value="@recipe.RecipeID">@recipe.RecipeName</option>
+                        }
+                    </select>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" onclick="saveRecipe()">Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function () {
+        $('.add-recipe').on('click', function () {
+            const selectedDay = $(this).data('day');
+            const selectedMeal = $(this).data('meal');
+
+            $('#selectedDay').val(selectedDay);
+            $('#selectedMeal').val(selectedMeal);
+        });
+
+        $('.generate-btn').on('click', function () {
+            window.location.href = '/Home/GetGroceryList';
+        });
+
+        window.saveRecipe = function () {
+            const recipeId = $('#recipeSelect').val();
+
+            if (!recipeId) {
+                alert('Please select a recipe.');
+                return;
+            }
+
+            $.ajax({
+                url: '/Home/MealPlan',
+                method: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({
+                    dayOfWeek: $('#selectedDay').val(),
+                    mealType: $('#selectedMeal').val(),
+                    recipeId: parseInt(recipeId)
+                }),
+                success: function (res) {
+                    if (res.success) {
+                        alert('Recipe saved!');
+                        location.reload();
+                    } else {
+                        alert('Error saving recipe.');
+                    }
+                },
+                error: function () {
+                    alert('AJAX error occurred. Check browser console.');
+                }
+            });
+        };
+    });
+</script>

@@ -1,0 +1,56 @@
+﻿@model Recipes.Models.User
+
+@{
+    Layout = null;
+    ViewBag.Title = "Login";
+}
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&display=swap" rel="stylesheet">
+<style>
+    body {
+        font-family: 'Bellefair', serif;
+        background-color: #0C134F;
+    }
+</style>
+
+<div class="min-h-screen flex items-center justify-center background-color: #0C134F;">
+    <div class="flex flex-col items-center">
+        <div class="flex flex-col items-center mb-6">
+            <div class="w-20 h-20 mb-2 mt-5">
+                <img src="~/Content/RecipeDeckLogo.png" alt="logo" class="w-full h-full object-contain" />
+            </div>
+            <h1 class="text-4xl text-white">RecipeDeck</h1>
+            <h4 class="text-gray-300 mt-2 text-center">A deck of personalized recipes at your fingertips</h4>
+        </div>
+        @using (Html.BeginForm("Login", "User", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            <div class="p-5 rounded-lg w-[350px] text-center">
+                <h2 class="text-3xl text-white mb-6">Login</h2>
+
+                <div class="mb-4 text-left">
+                    <label class="block text-white mb-1" for="UserName">Email:</label>
+                    @Html.TextBoxFor(m => m.Email, new { @class = "w-full p-3 rounded-full focus:outline-none focus:ring-2 focus:ring-purple-400", placeholder = "Enter your email" })
+                    @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-red-400 text-sm" })
+                </div>
+
+                <div class="mb-4 text-left">
+                    <label class="block text-white mb-1" for="Password">Password:</label>
+                    @Html.PasswordFor(m => m.Password, new { @class = "w-full p-3 rounded-full focus:outline-none focus:ring-2 focus:ring-purple-400", placeholder = "Enter your password" })
+                    @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-red-400 text-sm" })
+                </div>
+
+                <button type="submit" class="w-full bg-purple-400 hover:bg-purple-500 text-white font-semibold py-2 rounded-md transition mb-3">
+                    Login
+                </button>
+            </div>
+        }
+        <div class="mt-2 text-white text-center w-[350px]">
+            <p class="mb-2">or</p>
+            <p class="mb-4">Don’t have an account?</p>
+            <a href="@Url.Action("Signup", "User")" class="w-full block bg-purple-400 hover:bg-purple-500 text-white font-semibold py-2 rounded-md transition">
+                Sign Up
+            </a>
+        </div>
+    </div>
+</div>

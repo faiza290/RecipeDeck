@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Recipes\\Recipes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|e:\\recipes\\recipes\\recipes\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\homepage\\updateingredient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\homepage\\updateingredient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\home\\getgrocerylist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\home\\getgrocerylist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\home\\getcaloriesdistribution.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\home\\getcaloriesdistribution.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\homepage\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\homepage\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\home\\recipehomepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\home\\recipehomepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\user\\preferences.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\user\\preferences.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\shared\\_profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\shared\\_profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\views\\user\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\views\\user\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|E:\\Recipes\\Recipes\\recipes\\controllers\\homepagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{919CCE5A-801D-4886-BAE6-B422B15F907C}|Recipes\\Recipes.csproj|solutionrelative:recipes\\controllers\\homepagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateIngredient.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\HomePage\\UpdateIngredient.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\HomePage\\UpdateIngredient.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\HomePage\\UpdateIngredient.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\HomePage\\UpdateIngredient.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAJYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:51:21.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetGroceryList.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\Home\\GetGroceryList.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\Home\\GetGroceryList.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\Home\\GetGroceryList.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\Home\\GetGroceryList.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:39:09.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetCaloriesDistribution.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\Home\\GetCaloriesDistribution.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\Home\\GetCaloriesDistribution.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\Home\\GetCaloriesDistribution.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\Home\\GetCaloriesDistribution.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:34:12.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Preferences.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\User\\Preferences.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\User\\Preferences.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\User\\Preferences.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\User\\Preferences.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:06:06.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Profile.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\Shared\\_Profile.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\Shared\\_Profile.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\Shared\\_Profile.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\Shared\\_Profile.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T03:48:37.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Recipes\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Recipes\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAwIUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T17:18:31.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RecipeHomePage.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\Home\\RecipeHomePage.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\Home\\RecipeHomePage.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\Home\\RecipeHomePage.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\Home\\RecipeHomePage.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAGoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:16:25.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T03:41:45.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Recipes\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Recipes\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUCAAAAAAAAAAApwJEBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T22:01:02.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomePage.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\HomePage\\HomePage.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\HomePage\\HomePage.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\HomePage\\HomePage.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\HomePage\\HomePage.cshtml",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAANMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T04:28:31.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Views\\User\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Recipes\\Views\\User\\Profile.cshtml",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Views\\User\\Profile.cshtml",
+              "RelativeToolTip": "Recipes\\Views\\User\\Profile.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-12T03:39:47.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomePageController.cs",
+              "DocumentMoniker": "E:\\Recipes\\Recipes\\Recipes\\Controllers\\HomePageController.cs",
+              "RelativeDocumentMoniker": "Recipes\\Controllers\\HomePageController.cs",
+              "ToolTip": "E:\\Recipes\\Recipes\\Recipes\\Controllers\\HomePageController.cs",
+              "RelativeToolTip": "Recipes\\Controllers\\HomePageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T14:36:08.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

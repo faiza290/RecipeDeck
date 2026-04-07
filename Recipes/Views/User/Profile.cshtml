@@ -1,0 +1,144 @@
+﻿@{
+    ViewBag.Title = "My Profile";
+    Layout = "~/Views/Shared/_Profile.cshtml";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: 'Bellefair', serif;
+        background-color: #0C134F;
+        color: white;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 600px;
+        margin: 20px auto;
+    }
+
+    .section {
+        background-color: #5C469C;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 48px;
+    }
+
+        .section h2 {
+            font-family: 'Bellefair', serif;
+            font-weight: 400;
+            font-size: 50px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            margin: 10px 0;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+    .label {
+        font-family: 'Albert Sans', sans-serif;
+        font-weight: 400;
+        font-size: 22px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        margin-right: 10px;
+    }
+
+    .value-box {
+        display: inline-block;
+        background-color: white;
+        color: #0C134F;
+        padding: 5px 15px;
+        border-radius: 20px;
+        margin: 5px;
+        font-size: 14px;
+        font-family: 'Albert Sans', sans-serif;
+        border: 1px solid #ccc;
+    }
+
+    .preferences {
+        position: relative;
+    }
+
+    .edit-button {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background-color: #B39DDB;
+        color: black;
+        padding: 5px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 14px;
+        font-family: 'Albert Sans', sans-serif;
+    }
+
+    .footer {
+        text-align: center;
+        width: 100%;
+        font-size: 12px;
+        color: #ccc;
+        margin-top: 20px;
+    }
+</style>
+
+<div class="container">
+    <div class="section">
+        <h2>My Profile</h2>
+        <p>
+            <span class="label">Username:</span>
+            <span class="value-box">@ViewBag.UserName</span>
+        </p>
+    </div>
+
+    <div class="section preferences">
+        <h2>My Preferences</h2>
+        @{
+            var dietaryPreferences = ViewBag.DietaryPreferences as List<string>;
+            var allergens = ViewBag.Allergens as List<string>;
+        }
+        <p>
+            <span class="label">Dietary:</span>
+            @if (dietaryPreferences != null && dietaryPreferences.Any())
+            {
+                foreach (var pref in dietaryPreferences)
+                {
+                    <span class="value-box">@pref</span>
+                }
+            }
+            else
+            {
+                <span class="value-box">None</span>
+            }
+        </p>
+        <p>
+            <span class="label">Allergens:</span>
+            @if (allergens != null && allergens.Any())
+            {
+                foreach (var allergen in allergens)
+                {
+                    <span class="value-box">@allergen</span>
+                }
+            }
+            else
+            {
+                <span class="value-box">None</span>
+            }
+        </p>
+        <a href="@Url.Action("Preferences", "User")" class="edit-button">Edit</a>
+    </div>
+</div>

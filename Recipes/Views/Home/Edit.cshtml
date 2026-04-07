@@ -1,0 +1,16 @@
+﻿
+@model Recipes.Models.Users
+@{
+    ViewBag.Title = "Edit";
+}
+<main aria-labelledby="title">
+    <form action="/Home/Edit" method="post">
+        <input type="hidden" name="Id" value="@Model.id" />
+
+        <label for="Name">Name:</label><br>
+        <input type="text" id="Name" name="Name" value="@Model.name" /><br><br>
+
+        <input type="submit" value="Update User" />
+
+    </form>
+</main>

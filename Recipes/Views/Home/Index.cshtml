@@ -1,0 +1,27 @@
+﻿@model IEnumerable<Recipes.Models.Users>
+
+@{
+    ViewBag.Title = "Home Page";
+}
+
+<main>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+
+        </tr>
+        @foreach (var recipe in Model)
+        {
+            <tr>
+                <td>@recipe.id</td>
+                <td>@recipe.name</td>
+            
+                <td>
+                    <a href="@Url.Action("Edit", new { id = recipe.id })">Edit</a> |
+                    <a href="@Url.Action("Delete", new { id = recipe.id })">Delete</a>
+                </td>
+            </tr>
+        }
+    </table>
+</main>

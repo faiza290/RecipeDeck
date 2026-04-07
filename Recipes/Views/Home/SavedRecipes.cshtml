@@ -1,0 +1,167 @@
+﻿@model IEnumerable<Recipes.Models.Recipe>
+@{
+    ViewBag.Title = "Saved Recipes";
+}
+
+<main aria-labelledby="title" class="container mx-auto px-6 py-10">
+    <h2 id="title" class="text-[45px] leading-[52px] font-bellefair text-center text-white mb-8">
+        Saved Recipes
+    </h2>
+
+    <div class="bg-[#5C469C] rounded-xl p-6 md:p-10 text-center my-4 mx-auto w-100">
+        <p class="text-white text-[27px] font-albert mb-8">
+            Search by recipe name or cuisine type. Filter recipes according to difficulty level, cooking time, and meal type
+        </p>
+
+        <form class="space-y-4">
+            <div class="flex gap-3 p-2 bg-[#5C469C] rounded-lg mx-auto mt-8 mb-2 w-100">
+                <select name="difficulty" class="bg-[#D4ADFC] text-[#0C134F] text-[18px] font-albert-sans rounded-[10px] px-4 py-2 w-full" style="font-family: 'Albert Sans'; font-style: normal; font-weight: 400; font-size: 20px; line-height: 24px; text-align: center; color: #0C134F; ">
+                    >
+                    <option disabled selected>Difficulty Level</option>
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <select name="cookingTime" class="bg-[#D4ADFC] text-[#0C134F] text-[18px] font-albert-sans rounded-[10px] px-4 py-2 w-full" style="font-family: 'Albert Sans'; font-style: normal; font-weight: 400; font-size: 20px; line-height: 24px; text-align: center; color: #0C134F; ">
+                    <option disabled selected>Cooking Time</option>
+                    <option value="15">15 mins</option>
+                    <option value="30">30 mins</option>
+                    <option value="60">60 mins</option>
+                    <option value="90">90 mins</option>
+                    <option value="120">120 mins</option>
+
+                </select>
+
+                <select name="mealType" class="bg-[#D4ADFC] text-[#0C134F] text-[18px] font-albert-sans rounded-[10px] px-4 py-2 w-full" style="font-family: 'Albert Sans'; font-style: normal; font-weight: 400; font-size: 20px; line-height: 24px; text-align: center; color: #0C134F; ">
+                    <option disabled selected>Meal Type</option>
+                    <option value="breakfast">Breakfast</option>
+                    <option value="lunch">Lunch</option>
+                    <option value="dinner">Dinner</option>
+                    <option value="dessert">Dessert</option>
+                    <option value="snack">Snack</option>
+                </select>
+            </div>
+
+
+            <div class="px-4">
+                <div class="my-8 mx-auto w-full">
+                    <input type="text"
+                           placeholder="Search for recipes..."
+                           class="w-full px-5 py-2  text-[#0C134F]
+               placeholder-[#0C134F] bg-[#D4ADFC]
+               font-albert-sans text-[20px] rounded-[10px]
+               focus:outline-none focus:ring-2 focus:ring-[#BBA0E9] text-center"
+                           style="font-family: 'Albert Sans'; font-style:normal; font-weight: 400; line-height: 24px; " />
+
+                    @*<button id="resetFilters" type="button" class="bg-[#D4ADFC] text-[#0C134F] text-[20px] font-semibold px-6 py-2 rounded-r-[10px]">
+                        Reset Filters
+                    </button>*@
+
+                </div>
+            </div>
+        </form>
+
+        <div class="flex flex-wrap justify-center gap-8 mt-4">
+
+            @foreach (var recipe in Model)
+            {
+                var ingredientsList = (recipe.Ingredients ?? "").Split(',').Take(3).Select(p => p.Trim());
+                var ingredientsDisplay = string.Join(", ", ingredientsList);
+                <form method="post" action="/Home/RecipePage2" cursor-pointer">
+                    <input type="hidden" name="RecipeId" value="@recipe.RecipeID" />
+
+                    <button type="submit" class="flex flex-col items-center space-y-3 w-full">
+
+                        <div class="bg-white rounded-xl shadow-md w-[285px] p-4 text-[#0C134F]"
+                             data-difficulty="@recipe.DifficultyLevel.ToLower()"
+                             data-cooking-time="@recipe.CookingTime"
+                             data-meal-type="@recipe.MealType.ToLower()">
+                            <div class="flex flex-col items-center space-y-3">
+                                <img src="@recipe.ImageUrl" alt="@recipe.RecipeName"
+                                     class="w-[200px] h-[142px] sm:w-[180px] sm:h-[130px] rounded-lg object-cover mx-auto" />
+
+                                <h4 class="text-xl font-semibold text-center" style="font-family: 'Albert Sans'; font-style: normal; font-weight: 600; font-size: 25px; line-height: 30px; display: flex; align-items: center; color: #0C134F; ">
+                                    @recipe.RecipeName
+                                </h4>
+
+                                <p class="text-center text-[18px] leading-6 px-2" style="font-family: 'Albert Sans'; font-size: 22px;">
+                                    Includes: @ingredientsDisplay
+                                </p>
+                            </div>
+                        </div>
+                        </button>
+                </form>
+                    }
+            </div>
+    </div>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchInput = document.querySelector('input[placeholder="Search for recipes..."]');
+            const difficultySelect = document.querySelector('select:nth-of-type(1)');
+            const cookingTimeSelect = document.querySelector('select:nth-of-type(2)');
+            const mealTypeSelect = document.querySelector('select:nth-of-type(3)');
+            const recipeCards = document.querySelectorAll('.bg-white.rounded-xl.shadow-md');
+
+            function filterRecipes() {
+                const recipeCards = document.querySelectorAll('.bg-white.rounded-xl.shadow-md');
+
+                const searchText = searchInput.value.toLowerCase();
+                const difficulty = difficultySelect.value.toLowerCase();
+                const cookingTime = cookingTimeSelect.value;
+                const mealType = mealTypeSelect.value.toLowerCase();
+
+                recipeCards.forEach(card => {
+                    const name = card.querySelector('h4').innerText.toLowerCase();
+                    const includesText = card.querySelector('p').innerText.toLowerCase();
+
+                    const cardDifficulty = card.getAttribute('data-difficulty');
+                    const cardCookingTime = parseInt(card.getAttribute('data-cooking-time'));
+                    const cardMealType = card.getAttribute('data-meal-type');
+
+                    let matchesSearch = name.includes(searchText) || includesText.includes(searchText);
+
+                    let matchesDifficulty = true;
+                    if (difficulty && difficulty !== "difficulty level") {
+                        matchesDifficulty = cardDifficulty === difficulty;
+                    }
+
+                    let matchesCookingTime = true;
+                    if (cookingTime && cookingTime !== "Cooking Time") {
+                        matchesCookingTime = cardCookingTime <= parseInt(cookingTime);
+                    }
+
+                    let matchesMealType = true;
+                    if (mealType && mealType !== "meal type") {
+                        matchesMealType = cardMealType === mealType;
+                    }
+                    console.log(cookingTime, cardCookingTime, "|", difficulty, cardDifficulty, "|", mealType, cardMealType);
+                    if (matchesSearch && matchesDifficulty && matchesCookingTime && matchesMealType) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+
+            searchInput.addEventListener('input', filterRecipes);
+            difficultySelect.addEventListener('change', filterRecipes);
+            cookingTimeSelect.addEventListener('change', filterRecipes);
+            mealTypeSelect.addEventListener('change', filterRecipes);
+        });
+
+        document.getElementById('resetFilters').addEventListener('click', function () {
+            document.querySelector('input[placeholder="Search for recipes..."]').value = '';
+
+            document.querySelector('select[name="difficulty"]').selectedIndex = 0;
+            document.querySelector('select[name="cookingTime"]').selectedIndex = 0;
+            document.querySelector('select[name="mealType"]').selectedIndex = 0;
+
+            filterRecipes();
+        });
+
+    </script>
+
+</main>
